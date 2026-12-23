@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "arabic-text-audit"
 version = "0.1.0"
 description = "Clean Arabic text and find repeated or nearly repeated texts"
-readme = "README.md"
+readme = "README.txt"
 requires-python = ">=3.9"
 license = { file = "LICENSE" }
 authors = [{ name = "Aldaw Hussien" }]
