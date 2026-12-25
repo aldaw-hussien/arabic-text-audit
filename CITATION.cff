@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "arabic-text-audit: clean Arabic text and find repeated or nearly repeated texts"
+type: software
+authors:
+  - family-names: "Hussien"
+    given-names: "Aldaw"
+    orcid: "https://orcid.org/0009-0000-0512-2814"
+    affiliation: "Mustansiriyah University, Baghdad, Iraq"
+repository-code: "https://github.com/aldaw-hussien/arabic-text-audit"
+license: MIT
+keywords:
+  - Arabic
+  - natural language processing
+  - text normalisation
+  - near-duplicate detection
+  - dataset auditing
+abstract: "A Python tool that normalises Arabic text and finds repeated or nearly repeated texts using character n-gram similarity."
